@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЭКОКЛИН — Наши услуги</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Nunito', sans-serif;
+      background: #e8f5e9;
+      overflow-x: hidden;
+    }
+
+    /* Интро */
+    #intro {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: #a8d5ba;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      z-index: 1000;
+      overflow: hidden;
+    }
+
+    #intro h1 {
+      font-size: 64px;
+      color: white;
+      letter-spacing: 5px;
+      margin: 0;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Листики вокруг */
+    .leaf {
+      position: absolute;
+      width: 25px;
+      height: 25px;
+      opacity: 0.8;
+      animation: floatLeaf 4s infinite;
+    }
+
+    @keyframes floatLeaf {
+      0% { transform: translate(0, 0) rotate(0deg); opacity: 0; }
+      10% { opacity: 1; }
+      50% { transform: translate(var(--x), var(--y)) rotate(180deg); opacity: 1; }
+      100% { opacity: 0; transform: translate(var(--xEnd), var(--yEnd)) rotate(360deg); }
+    }
+
+    #mainContent { display: none; max-width: 900px; margin: 0 auto; padding: 20px; }
+
+    section {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+    }
+
+    h2 { color: #4caf80; margin-top: 20px; font-size: 28px; }
+    h3 { color: #2e7d32; margin-top: 15px; font-size: 22px; }
+    ul { margin: 15px 0 20px 0; padding: 0; list-style: none; }
+    li { margin: 10px 0; padding-left: 40px; position: relative; display: flex; align-items: center; }
+    li img { width: 25px; height: 25px; margin-right: 10px; flex-shrink: 0; }
+    .additional { font-style: italic; color: #555; padding-left: 0; }
+    footer { background: #c8e6c9; text-align: center; padding: 15px; font-size: 14px; color: #555; }
+  </style>
+</head>
+<body>
+
+<!-- Интро -->
+<div id="intro">
+  <h1>ECOCLEAN</h1>
+  <!-- Маленькие листики с надежного хостинга -->
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Green_clover_icon.svg" class="leaf" style="--x: 100px; --y: -200px; --xEnd: -200px; --yEnd: 300px;">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Green_clover_icon.svg" class="leaf" style="--x: -150px; --y: -100px; --xEnd: 200px; --yEnd: 350px;">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Green_clover_icon.svg" class="leaf" style="--x: 200px; --y: -150px; --xEnd: -150px; --yEnd: 400px;">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Green_clover_icon.svg" class="leaf" style="--x: -100px; --y: -200px; --xEnd: 150px; --yEnd: 300px;">
+</div>
+
+<!-- Основной контент -->
+<div id="mainContent">
+  <section>
+    <h2>Поддерживающая уборка</h2>
+    <ul>
+      <li><img src="https://img.icons8.com/ios-filled/50/4caf50/floor.png"/>Мытьё полов и плинтусов</li>
+      <li><img src="https://img.icons8.com/ios-filled/50/4caf50/kitchen.png"/>Мытьё всех поверхностей на кухне</li>
+      <li><img src="https://img.icons8.com/ios-filled/50/4caf50/dishwasher.png"/>Мытьё посуды — до 30 минут бесплатно</li>
+      <li><img src="https://img.icons8.com/ios-filled/50/4caf50/cabinet.png"/>Мытьё фасадов, протирка пыли на открытых поверхностях</li>
+      <li><img src="https://img.icons8.com/ios-filled/50/4caf50/mop.png"/>Протирка мелких деталей и труднодоступных мест</li>
+      <li><img src="https://img.icons8.com/ios-filled/50/4caf50/ventilation.png"/>Мытьё вытяжки на кухне</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Генеральная уборка</h2>
+    <ul>
+      <li><img src="https://img.icons8.com/ios-filled/50/4caf50/room.png"/>Глубокая чистка всех комнат</li>
+      <li><img src="https://img.icons8.com/ios-filled/50/4caf50/cleaning.png"/>Мытьё всех поверхностей, шкафов и дверей</li>
+      <li><img src="https://img.icons8.com/ios-filled/50/4caf50/window.png"/>Мытьё окон, дверей, плинтусов и труднодоступных мест</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Уборка после ремонта</h2>
+    <ul>
+      <li><img src="https://img.icons8.com/ios-filled/50/4caf50/construction.png"/>Удаление строительной пыли</li>
+      <li><img src="https://img.icons8.com/ios-filled/50/4caf50/window.png"/>Мытьё окон, полов, стен</li>
+      <li><img src="https://img.icons8.com/ios-filled/50/4caf50/garbage.png"/>Вынос мусора</li>
+    </ul>
+  </section>
+
+  <footer>
+    © ECO CLEAN — Чистота и порядок для вашего дома
+  </footer>
+</div>
+
+<script>
+  // Через 3 секунды скрываем интро и показываем основной сайт
+  setTimeout(() => {
+    document.getElementById('intro').style.display = 'none';
+    document.getElementById('mainContent').style.display = 'block';
+  }, 3000);
+</script>
+
+</body>
+</html>
+
+
